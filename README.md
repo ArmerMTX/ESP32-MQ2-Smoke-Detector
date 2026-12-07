@@ -21,11 +21,11 @@ When I was grade 10, There are Team-Project Subject that include using ESP32 as 
 - MQ-2 Sensor
 - Wires
 
-** Required Arduino Libraries:**
+**Required Arduino Libraries:**
+
 - `WiFi.h`
 - `ArtronShop_LineNotify`
 - `WiFiManager`
-**
 
 **Wiring Diagram:**
 <p align="center">
@@ -52,5 +52,7 @@ When I was grade 10, There are Team-Project Subject that include using ESP32 as 
 2. Open the `Rauchmolder/` folder and open `.ino` file in the Auduino IDE
 3. Upload the sketch to your board
 
-
+## WARNING 
+- If You Already Buy Newly MQ-2 Left it heat for 48 hours for more accurate sensor results
+- Enable this Device in Good Condition (No Smoke or Pollution) Because each new session this device need to calibrate itself 
 
