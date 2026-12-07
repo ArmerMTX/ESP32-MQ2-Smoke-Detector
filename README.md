@@ -10,13 +10,11 @@ When I was grade 10, There are Team-Project Subject that include using ESP32 as 
 </p>
 
 ## Features
----
 - **Detect gas** Detect any gas leak from CO,LPG,Smoke
 - **Buzzer Alert** Alert Nearby People that there are accident happened here 
 - **Notify by LINE** Notify when some accidents happened.
 
 ## Hardware & Required Materials
----
 **Required Parts:**
 - ESP32 WROOM32
 - 1x Buzzer Module
@@ -30,7 +28,7 @@ When I was grade 10, There are Team-Project Subject that include using ESP32 as 
 **
 
 **Wiring Diagram:**
-<p align="center"<
+<p align="center">
 
 </p>
 
@@ -42,5 +40,17 @@ When I was grade 10, There are Team-Project Subject that include using ESP32 as 
 * `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`
 5. Go to the boardmanager (**Tools > Board > Board Manager**).
 6. Search for "esp32"
-7. Find esp32 by Expressif Systems
+7. Find "esp32" by Expressif Systems Click "Install"
+8. Go to **Tools > Board > esp32 > ESP32-WROOM-DA Module**
+9. Plug your board to a Your PC USB Port, Go to **Tools > Port > (Relevant Port)** 
+
+## QuickStart
+
+### Instructions
+
+1. Click the `<> Code` button and download the ZIP
+2. Open the `Rauchmolder/` folder and open `.ino` file in the Auduino IDE
+3. Upload the sketch to your board
+
+
 
