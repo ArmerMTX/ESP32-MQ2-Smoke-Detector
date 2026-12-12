@@ -55,4 +55,7 @@ When I was grade 10, There are Team-Project Subject that include using ESP32 as 
 ## WARNING 
 - If You Already Buy Newly MQ-2 Left it heat for 48 hours for more accurate sensor results
 - Enable this Device in Good Condition (No Smoke or Pollution) Because each new session this device need to calibrate itself 
+## AI Disclosure
+- GPT 3.5 **(since I do project at January 2024)**
+
 

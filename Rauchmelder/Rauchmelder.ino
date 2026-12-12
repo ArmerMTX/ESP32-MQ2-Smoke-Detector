@@ -1,7 +1,7 @@
 #include <WiFi.h>
 #include <WiFiManager.h>
 #include <ArtronShop_LineNotify.h>
-#define LINE_TOKEN ""
+#define LINE_TOKEN "YOUR_TOKEN"  //Insert Your line Notify Token
 
 #define MQ_PIN (35)
 #define RL_VALUE (5)
@@ -92,7 +92,7 @@ void setup() {
   Serial.print("\n");
 
   WiFiManager wm;
-  bool res = wm.autoConnect("YOUR_WIFI_Name", "PASSWORD");
+  bool res = wm.autoConnect("YOUR_WIFI_Name", "PASSWORD"); //Enter WIFI ssid and password for set up wifi for enter wifi password useful if you usually change location
   if(!res) {
     Serial.println("Failed to connect");
   } else {
